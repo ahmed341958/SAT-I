@@ -1,0 +1,321 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SAT Math Practice Test (Digital) – Expanded Question Bank & Video Help</title>
+<style>
+:root{--ink:#1c2541;--bl:#2457c5;--bg:#f6f7fb;--ln:#c9cfdf;--ok:#1e8e3e;--bad:#c0262d}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,Segoe UI,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+button{font:inherit;cursor:pointer;border:1px solid var(--ink);background:#fff;color:var(--ink);border-radius:20px;padding:7px 16px}
+button.p{background:var(--bl);border-color:var(--bl);color:#fff;font-weight:600}button:focus-visible,input:focus-visible{outline:3px solid #f2a900;outline-offset:2px}
+header{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 18px;background:#fff;border-bottom:3px dashed var(--ln);position:sticky;top:0;z-index:5}
+header b{font-size:17px}header .sp{flex:1}#tm{font:700 20px ui-monospace,Consolas,monospace;min-width:66px;text-align:center}
+main{max-width:820px;margin:0 auto;padding:22px 18px 90px}body.co main{margin-right:460px}
+.card{background:#fff;border:1px solid var(--ln);border-radius:12px;padding:22px}
+h1{font:700 30px/1.2 Georgia,serif;margin:.2em 0 .4em}input[type=text]{font:inherit;padding:9px 12px;border:1px solid var(--ink);border-radius:8px;width:100%;max-width:340px}
+.modes{display:flex;gap:12px;margin:10px 0 16px;max-width:520px}
+.modes label{flex:1;margin:0;border:2px solid var(--ln);border-radius:10px;padding:11px 14px;text-align:center;font-weight:600;background:#fff;cursor:pointer;transition:.15s}
+.modes input{display:none}
+.modes label:has(input:checked){border-color:var(--bl);background:#e8effd;color:var(--bl)}
+.modes small{display:block;font-weight:400;color:#55607f;font-size:13px;margin-top:2px}
+.qh{display:flex;gap:12px;align-items:center;background:#e3e7f3;padding:6px 12px;border-radius:6px;margin-bottom:14px}.qh .n{background:var(--ink);color:#fff;padding:1px 10px;border-radius:4px;font-weight:700}
+.qh .fl{margin-left:auto;border-radius:6px;padding:3px 10px}.qh .fl.on{background:#ffe9a8}
+.q{font:19px/1.65 Georgia,'Times New Roman',serif;margin:10px 0 18px}.q sup{font-size:.7em}
+.o{display:flex;gap:12px;align-items:center;width:100%;text-align:left;border-radius:10px;margin:9px 0;padding:11px 14px;font:18px Georgia,serif}.o i{font:700 15px system-ui;display:inline-grid;place-items:center;width:28px;height:28px;border:1.5px solid var(--ink);border-radius:50%;flex:none}
+.o.s{border:2px solid var(--bl);background:#e8effd}.o.s i{background:var(--bl);border-color:var(--bl);color:#fff}
+.o.ok{border:2px solid var(--ok);background:#e7f6ea}.o.ok i{background:var(--ok);border-color:var(--ok);color:#fff}
+.o.bad{border:2px solid var(--bad);background:#fde8e8}.o.bad i{background:var(--bad);border-color:var(--bad);color:#fff}
+.o:disabled,.spr:disabled{opacity:.95;cursor:default}
+.spr{font:22px ui-monospace,Consolas,monospace;padding:8px 12px;width:180px;border:2px solid var(--ink);border-radius:8px}.hint{font:14px system-ui;color:#55607f}
+.chk-btn{margin-top:14px;padding:9px 20px;border:0;border-radius:10px;background:var(--ok);color:#fff;font-weight:700;font-size:15px}
+.vid-btn{margin-top:14px;margin-left:8px;padding:9px 16px;border-radius:10px;background:#fff;color:var(--bl);border:1.5px solid var(--bl);font-weight:600;font-size:15px}
+.fb{margin-top:16px;border-radius:10px;padding:12px 16px;font-size:16px}
+.fb.ok{background:#e7f6ea;border:1.5px solid var(--ok);color:#135e28}.fb.bad{background:#fde8e8;border:1.5px solid var(--bad);color:#8f191e}
+.sol-box{margin-top:12px;background:#f4f6ff;border:1.5px solid #c8d1f0;border-radius:10px;padding:14px 16px}
+.sol-box h4{margin:0 0 8px;color:var(--bl);font-size:16px}
+.sol-box ol{margin:0;padding-left:22px}.sol-box li{margin:5px 0;font-size:15.5px}.sol-box li:last-child{font-weight:700;color:var(--ink)}
+.vid-box{margin-top:12px;background:#eef3ff;border:1.5px solid #b6c6f5;border-radius:10px;padding:14px 16px}
+.vid-top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.vid-frame{position:relative;width:100%;padding-top:56.25%;border-radius:8px;overflow:hidden;background:#0b1020}
+.vid-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+footer{position:fixed;left:0;right:0;bottom:0;display:flex;gap:10px;align-items:center;justify-content:space-between;padding:10px 18px;background:#fff;border-top:3px dashed var(--ln);z-index:5}body.co footer{right:460px}
+.md{position:fixed;inset:0;background:#0007;display:grid;place-items:center;z-index:20;padding:14px}.md>div{background:#fff;border-radius:12px;padding:20px;max-width:620px;width:100%;max-height:90vh;overflow:auto}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:8px;margin:14px 0}.g button{border-radius:8px;padding:8px 0;position:relative}.g .a{background:var(--bl);color:#fff;border-color:var(--bl)}.g .c{outline:3px solid var(--ink)}.g .f::after{content:"\1F6A9";position:absolute;top:-9px;right:-5px;font-size:13px}
+#calc{position:fixed;top:0;right:0;bottom:0;width:460px;max-width:100vw;background:#fff;border-left:3px solid var(--ink);z-index:10;display:none;flex-direction:column}body.co #calc{display:flex}
+#calc h3{margin:0;padding:10px 14px;background:var(--ink);color:#fff;display:flex;justify-content:space-between;align-items:center;font-size:15px}#calc h3 button{padding:2px 12px;font-size:13px}#dz{flex:1;min-height:0}#dz .m{padding:20px}
+.r{border-left:5px solid var(--ln);padding:8px 12px;margin:8px 0;background:#fff;border-radius:0 8px 8px 0}.r.y{border-color:var(--ok)}.r.n{border-color:var(--bad)}
+.sc{font:700 44px Georgia,serif}@media(max-width:900px){body.co main{margin-right:auto}body.co footer{right:0}#calc{top:auto;height:62vh;border-left:0;border-top:3px solid var(--ink);width:100%}}
+@media(prefers-color-scheme:dark){:root{--ink:#e8ecf8;--bg:#10152a;--ln:#37406a;--bl:#6c97ff}body{background:var(--bg)}button,header,footer,.card,.md>div,.r,#calc,.modes label{background:#182044;color:var(--ink)}.o.s,.modes label:has(input:checked){background:#223476}.o.ok,.fb.ok{background:#153822;color:#b8f2c8}.o.bad,.fb.bad{background:#3f181c;color:#ffc4c7}.sol-box,.vid-box{background:#1e2854;border-color:#3b4982}.qh{background:#25305e}button.p{color:#0b1020}.g .a{color:#0b1020}.o.s i{color:#0b1020}#calc{border-color:var(--ln)}}
+</style></head><body>
+<div id="app"></div>
+<div id="calc"><h3><span>Desmos Graphing Calculator</span><button onclick="tc()">Close</button></h3><div id="dz"></div></div>
+<script src="https://www.desmos.com/api/v1.9/calculator.js?apiKey=dcb31709b452b1cf9dc26972add0fda6"></script>
+<script>
+const TEACHER_PIN="1234";
+const FORM_URL="https://formspree.io/f/mkjryedl";
+const MIN=35,TITLE="SAT Math Practice Test";
+
+const VIDEOS = {
+  percent:     {id:"EuzcYMTIDjg", title:"SAT Math: Percentages (Foundations)"},
+  systems:     {id:"-dVy1rjQQto", title:"SAT Math: System of Equations Tutorial"},
+  trig:        {id:"czpNWt72Lek", title:"SAT Math: Right Triangle Trigonometry"},
+  specialTrig: {id:"p70UBGCHZrQ", title:"SAT Math: Special Right Triangles (30-60-90)"},
+  stats:       {id:"6soyH2iLdQg", title:"SAT Math: Mean, Median & Mode"},
+  dist:        {id:"b8zNtnGRe5M", title:"SAT Math: Mean, Median, Range & Standard Deviation"},
+  algebra:     {id:"BR3gSb8jNpo", title:"SAT Math: Algebra Review"},
+  quadratics:  {id:"fXUfYbQrnRw", title:"SAT Math: Quadratic Functions & Parabolas"},
+  vertex:      {id:"yX0RLaCUn7U", title:"SAT Math: Quadratics (Vertex Form, Square & Formula)"},
+  exp:         {id:"1ZE5EihrtZc", title:"SAT Math: Exponential Growth & Decay"},
+  circles:     {id:"JKA_WqE6BNo", title:"SAT Math: Circles, Arcs, Sectors & Radians"},
+  arcLen:      {id:"aEObQtzcido", title:"SAT Math: Arc Length & Area of a Sector"},
+  linear:      {id:"lLC3YEKEZmo", title:"SAT Math: Slope, Intercepts & Equation of a Line"}
+};
+
+function videoFor(q){
+  const t = txt(q[0]).toLowerCase();
+  if (t.includes("parabola") || t.includes("vertex") || t.includes("maximum value") || t.includes("minimum value")) return VIDEOS.vertex;
+  if (t.includes("discriminant") || t.includes("quadratic") || t.includes("x^2") || t.includes("x²")) {
+    if (t.includes("circle")) return VIDEOS.circles;
+    return VIDEOS.quadratics;
+  }
+  if (t.includes("exponential") || t.includes("triples") || t.includes("doubles every") || t.includes("compounds") || t.includes("depreciat") || t.includes("grows by")) return VIDEOS.exp;
+  if (t.includes("arc") || t.includes("sector") || t.includes("radians")) return VIDEOS.arcLen;
+  if (t.includes("circle") || t.includes("circumference") || t.includes("sphere")) return VIDEOS.circles;
+  if (t.includes("mean") || t.includes("median") || t.includes("mode") || t.includes("bar graph") || t.includes("standard deviation")) return VIDEOS.stats;
+  if (t.includes("sin") || t.includes("cos") || t.includes("tan")) return VIDEOS.trig;
+  if (t.includes("30-60-90") || t.includes("special right")) return VIDEOS.specialTrig;
+  if (t.includes("system") || t.includes("infinitely many") || t.includes("no solution")) return VIDEOS.systems;
+  if (t.includes("slope") || t.includes("intercept") || t.includes("line of best fit") || t.includes("defines the line") || t.includes("xy-plane passes through")) return VIDEOS.linear;
+  if (t.includes("%") || t.includes("percent")) return VIDEOS.percent;
+  return VIDEOS.algebra;
+}
+
+const BANK=[[
+["What is 15% of 240?",["24","30","36","48"],2],
+["If 3x + 7 = 25, what is the value of x?",0,6],
+["The function f is defined by f(x) = 2x^2 − 5. What is f(4)?",["11","27","32","59"],1],
+["A gym charges a $40 sign-up fee plus $25 per month. A member plans to spend at most $190 in total over m months. Which inequality represents this situation?",["40m + 25 ≤ 190","25m + 40 ≤ 190","65m ≤ 190","25m ≤ 150 + 40"],1],
+["A bag holds 5 red, 7 blue, and 8 green marbles. One marble is chosen at random. What is the probability that it is green?",["1/20","2/5","3/5","8/12"],1],
+["A machine fills 18 bottles per minute. How many bottles does it fill in 2.5 hours?",0,2700],
+["y = 2x + 1<br>3x + y = 16<br>The solution to the system is (x, y). What is the value of x?",["2","3","5","7"],1],
+["Triangle ABC is similar to triangle DEF, with B and E corresponding. Angle B measures 64°. What is the measure of angle E?",["26°","64°","116°","128°"],1],
+["What is the mean of the data set 4, 8, 9, 11, 18?",0,10],
+["What is the positive solution to x^2 − 49 = 0?",0,7],
+["Which expression is equivalent to 5(2x − 3) − 4x?",["6x − 15","6x − 3","14x − 15","2x − 15"],0],
+["A line in the xy-plane passes through (0, 3) and (4, 11). What is the slope of the line?",["1/2","2","3","8"],1],
+["A circle has an area of 49π. What is its circumference?",["7π","14π","49π","98π"],1],
+["A town of 2,000 people grows by 5% each year. Which function gives the population after t years?",["2000(0.05)^t","2000(1.05)^t","2000 + 1.05t","2000(5)^t"],1],
+["2x + 3y = 12<br>kx + 6y = 30<br>For what value of k does the system have no solution?",0,4],
+["The length of a rectangle is 3 more than its width. The perimeter is 54. What is the width of the rectangle?",0,12],
+["g(x) = −x^2 + 6x + 1. What is the maximum value of g?",["3","9","10","19"],2],
+["A right triangle has legs of length 9 and 12. What is the length of its hypotenuse?",["15","18","21","108"],0],
+["What is the median of 3, 5, 8, 12, 12, 20?",0,10],
+["A car travels at 72 kilometers per hour. What is this speed in meters per second?",["10","20","72","259.2"],1],
+["The cost, in dollars, of producing n items is C(n) = 12n + 150. What does the number 12 represent?",["The fixed cost","The cost of each additional item","The total cost of 12 items","The number of items produced"],1],
+["If 2^{x+3} = 64, what is the value of x?",0,3]
+],[
+["If 3(x − 2) = 2x + 9, what is the value of x?",["3","7","15","21"],2],
+["4x − y = 10<br>x + y = 5<br>The solution to the system is (x, y). What is the value of y?",0,2],
+["Which expression is equivalent to (x + 4)^2 − (x − 4)^2?",["16","16x","2x^2 + 32","8x"],1],
+["How many real solutions does 2x^2 − 4x + 5 = 0 have?",["Zero","Exactly one","Exactly two","Infinitely many"],0],
+["What is the smaller solution of x^2 − 10x + 16 = 0?",0,2],
+["A car bought for $30,000 loses 12% of its value each year. To the nearest dollar, what is its value after 3 years?",["$19,200","$20,444","$21,600","$26,400"],1],
+["A line y = ax + b passes through (2, 7) and (5, 16). What is the value of a + b?",0,4],
+["Which point lies on the circle (x − 3)^2 + (y + 2)^2 = 25?",["(3, 3)","(0, −5)","(8, 2)","(5, 2)"],0],
+["In a right triangle, the sine of angle A is 5/13 and the hypotenuse is 39. What is the length of the side opposite angle A?",0,15],
+["Which expression is equivalent to (x^2 − 9)/(x − 3), where x ≠ 3?",["x − 3","x + 3","x^2 − 3","x + 9"],1],
+["A price is increased by 20%, and then the new price is decreased by 20%. Compared with the original price, the final price is",["the same","4% lower","4% higher","20% lower"],1],
+["Five pens and 3 notebooks cost $19. Two pens and 3 notebooks cost $13. What is the cost, in dollars, of one notebook?",0,3],
+["A circle has radius 6. An arc of the circle has a central angle of 60°. What is the length of the arc?",["π","2π","6π","12π"],1],
+["What is the positive solution to |2x − 6| = 10?",0,8],
+["f(x) = 3x^2 − 12x + 7. What is the minimum value of f?",["−5","−2","2","7"],0],
+["Two similar triangles have corresponding sides in the ratio 3 : 5. The smaller triangle has an area of 18. What is the area of the larger triangle?",0,50],
+["What is the measure, in degrees, of an angle of 5π/6 radians?",["75","120","150","300"],2],
+["4x + ky = 10<br>6x + 9y = 15<br>For what value of k does the system have infinitely many solutions?",0,6],
+["What is the volume of a sphere with radius 3?",["12π","27π","36π","108π"],2],
+["A culture of bacteria starts with 50 cells and triples every 4 hours. How many cells are there after 12 hours?",0,1350],
+["The circle x^2 + y^2 − 6x + 8y = 0 has radius r. What is the value of r?",0,5],
+["In a right triangle, sin x° = 0.8. What is the value of cos(90 − x)°?",["0.2","0.6","0.8","1.25"],2]
+]];
+
+const SOL=[[
+"0.15 × 240 = 36.","3x + 7 = 25 → 3x = 18 → x = 6.","f(4) = 2(4²) − 5 = 32 − 5 = 27.","Cost = 25m + 40 and it must be at most 190.","8 green out of 5 + 7 + 8 = 20 marbles: 8/20 = 2/5.","2.5 hours = 150 minutes; 150 × 18 = 2,700.","Substitute y = 2x + 1: 3x + 2x + 1 = 16 → 5x = 15 → x = 3.","Corresponding angles of similar triangles are equal, so E = 64°.","(4 + 8 + 9 + 11 + 18) ÷ 5 = 50 ÷ 5 = 10.","x² = 49 → x = ±7; the positive solution is 7.","5(2x − 3) − 4x = 10x − 15 − 4x = 6x − 15.","Slope = (11 − 3)/(4 − 0) = 2.","πr² = 49π → r = 7, so C = 2π(7) = 14π.","5% growth multiplies by 1.05 each year: 2000(1.05)^t.","Doubling the first equation gives 4x + 6y = 24. With k = 4 the left sides match but 30 ≠ 24, so there is no solution.","Perimeter 2(w + w + 3) = 54 → 2w + 3 = 27 → w = 12.","The vertex is at x = −b/2a = 3; g(3) = −9 + 18 + 1 = 10.","√(9² + 12²) = √225 = 15.","The two middle values are 8 and 12; the median is their average, 10.","72 km/h = 72,000 m ÷ 3,600 s = 20 m/s.","In C(n) = 12n + 150, 12 is the cost added by each additional item.","64 = 2^6, so x + 3 = 6 and x = 3."],[
+"3x − 6 = 2x + 9 → x = 15.","Add the equations: 5x = 15 → x = 3; then y = 5 − 3 = 2.","Difference of squares: [(x+4) − (x−4)][(x+4) + (x−4)] = 8 · 2x = 16x.","Discriminant = (−4)² − 4(2)(5) = −24 < 0, so there are no real solutions.","x² − 10x + 16 = (x − 2)(x − 8) = 0, so x = 2 or 8. The smaller is 2.","30,000(0.88)^3 = 30,000(0.681472) ≈ 20,444.","Slope = (16 − 7)/(5 − 2) = 3; 7 = 3(2) + b → b = 1; a + b = 4.","For (3, 3): 0² + 5² = 25 ✓. The other points do not satisfy the equation.","sin A = opposite/hypotenuse = 5/13, so opposite = 39 × 5/13 = 15.","x² − 9 = (x − 3)(x + 3); cancel x − 3 to get x + 3.","1.20 × 0.80 = 0.96 of the original, which is 4% lower.","Subtract the equations: 3p = 6 → p = 2. Then 5(2) + 3n = 19 → n = 3.","Arc = (60/360)(2π · 6) = 2π.","2x − 6 = 10 → x = 8.","The vertex is at x = 12/6 = 2; f(2) = 12 − 24 + 7 = −5.","Area scales by the square of the side ratio: (5/3)² × 18 = 50.","5π/6 × 180/π = 150°.","The second equation must be proportional: 4/6 = k/9 → k = 6.","V = (4/3)π(3³) = 36π.","12 hours is 3 tripling periods: 50 × 3³ = 1,350.","Complete the square: (x − 3)² + (y + 4)² = 25, so r = 5.","cos(90 − x)° = sin x° = 0.8."]];
+BANK.forEach((b,m)=>b.forEach((q,i)=>q[3]=SOL[m][i]));
+const txt=s=>s.replace(/<[^>]+>/g," ").replace(/\s+/g," ").trim();
+const SV='style="max-width:380px;width:100%;background:#fff;border:1px solid #aaa;border-radius:6px;display:block;margin:8px 0"';
+const G=(fs,x0,x1,y0,y1,P=[])=>{const w=320,h=240,sx=Math.ceil((x1-x0)/10),sy=Math.ceil((y1-y0)/10),X=x=>34+(x-x0)/(x1-x0)*(w-46),Y=y=>h-24-(y-y0)/(y1-y0)*(h-36);let s=`<svg viewBox="0 0 ${w} ${h}" ${SV}>`;
+for(let x=Math.ceil(x0/sx)*sx;x<=x1;x+=sx)s+=`<line x1="${X(x)}" y1="${Y(y0)}" x2="${X(x)}" y2="${Y(y1)}" stroke="#ddd"/><text x="${X(x)}" y="${h-10}" font-size="10" text-anchor="middle" fill="#222">${x}</text>`;
+for(let y=Math.ceil(y0/sy)*sy;y<=y1;y+=sy)s+=`<line x1="${X(x0)}" y1="${Y(y)}" x2="${X(x1)}" y2="${Y(y)}" stroke="#ddd"/><text x="${X(x0)-4}" y="${Y(y)+3}" font-size="10" text-anchor="end" fill="#222">${y}</text>`;
+s+=`<line x1="${X(x0)}" y1="${Y(0)}" x2="${X(x1)}" y2="${Y(0)}" stroke="#222"/><line x1="${X(0)}" y1="${Y(y0)}" x2="${X(0)}" y2="${Y(y1)}" stroke="#222"/>`;
+[].concat(fs).forEach(f=>{let p="";for(let i=0;i<=160;i++){const x=x0+(x1-x0)*i/160,y=f(x);if(y>=y0&&y<=y1)p+=X(x).toFixed(1)+","+Y(y).toFixed(1)+" "}s+=`<polyline points="${p}" fill="none" stroke="#2457c5" stroke-width="2"/>`});
+P.forEach(([x,y])=>s+=`<circle cx="${X(x)}" cy="${Y(y)}" r="3.5" fill="#c0262d"/>`);return s+"</svg>"};
+const Bc=v=>{const w=300,h=190,m=Math.max(...v),bw=(w-40)/v.length;return `<svg viewBox="0 0 ${w} ${h}" ${SV}>`+v.map((a,i)=>{const bh=(h-45)*a/m,cx=30+i*bw+bw/2;return `<rect x="${cx-bw/2+6}" y="${h-25-bh}" width="${bw-12}" height="${bh}" fill="#9fb4e0" stroke="#222"/><text x="${cx}" y="${h-10}" font-size="11" text-anchor="middle" fill="#222">Club ${i+1}</text><text x="${cx}" y="${h-29-bh}" font-size="11" text-anchor="middle" fill="#222">${a}</text>`}).join("")+"</svg>"};
+const T=r=>`<table style="border-collapse:collapse;font:15px system-ui;margin:8px 0">${r.map((a,i)=>`<tr>${a.map(c=>`<${i?"td":"th"} style="border:1px solid #888;padding:3px 10px">${c}</${i?"td":"th"}>`).join("")}</tr>`).join("")}</table>`;
+
+// Extra visual & word questions for Module 1 and Module 2
+BANK[0].push(
+["The graph of a line is shown. Which equation defines the line?"+G(x=>2*x+2,-2,6,-2,14,[[0,2],[3,8]]),["y = 2x + 2","y = 3x + 2","y = 2x + 3","y = x + 2"],0,"The line crosses the y-axis at (0, 2). Slope = (8 − 2)/(3 − 0) = 2, so y = 2x + 2."],
+["The bar graph shows the number of votes five clubs received."+Bc([12,18,9,15,6])+"What is the mean number of votes per club?",0,12,"Total = 12 + 18 + 9 + 15 + 6 = 60. Mean = 60 ÷ 5 = 12."],
+["The graph of a parabola is shown. What is its vertex?"+G(x=>(x-2)**2-1,-1,5,-3,6),["(2, −1)","(−2, 1)","(1, 2)","(−1, 2)"],0,"The lowest point of the curve is at x = 2, y = −1, so the vertex is (2, −1)."],
+["The graph of an exponential function is shown. Which equation could define it?"+G(x=>3*2**x,-2,4,0,24,[[0,3],[1,6],[2,12]]),["y = 3(2)^x","y = 2(3)^x","y = 3x + 2","y = 2x + 3"],0,"At x = 0, y = 3, and y doubles each time x increases by 1, so y = 3(2)^x."],
+["The scatterplot and its line of best fit are shown. Which equation represents the line of best fit?"+G(x=>2*x+1,0,7,0,14,[[1,3],[2,4],[3,8],[4,8],[5,12],[6,12]]),["y = −2x + 1","y = 2x + 1","y = x + 2","y = 2x + 9"],1,"The line passes through (0, 1) and (3, 7): slope = 6/3 = 2 and intercept = 1."],
+["What is the value of x in the equation 5(x − 3) = 2x + 9?",0,8,"5x − 15 = 2x + 9 → 3x = 24 → x = 8."],
+["A right circular cone has radius 3 and height 4. What is its volume?",["12π","16π","36π","48π"],0,"V = (1/3)πr²h = (1/3)π(9)(4) = 12π."],
+["The table shows the number of cats and dogs owned by students in two classes."+T([["","Class A","Class B"],["Cats",12,20],["Dogs",18,10]])+"A student who owns a cat is chosen at random. What is the probability that the student is in Class A? (Enter a fraction or decimal.)",0,0.375,"32 students own cats and 12 of them are in Class A: 12/32 = 3/8 = 0.375."],
+["If 25% of a number is 45, what is 60% of that number?",["90","108","120","135"],1,"0.25n = 45 → n = 180. 60% of 180 = 0.60 × 180 = 108."],
+["A line passes through (2, −3) and is parallel to y = 4x + 7. What is its y-intercept?",0,-11,"Parallel lines have the same slope m = 4. Using (2, −3): −3 = 4(2) + b → b = −11."],
+["What is the sum of the solutions to x^2 − 7x + 10 = 0?",0,7,"By Vieta's formula (or factoring (x − 5)(x − 2) = 0), sum = 5 + 2 = 7."],
+["A rectangle has area 72 and length twice its width. What is its perimeter?",0,36,"w(2w) = 72 → w² = 36 → w = 6, l = 12. Perimeter = 2(6 + 12) = 36."]);
+
+BANK[1].push(
+["The graph of a system of two linear equations is shown. What is the solution (x, y)?"+G([x=>x+1,x=>-x+5],-1,6,-1,7,[[2,3]]),["(2, 3)","(3, 2)","(1, 4)","(4, 1)"],0,"The lines cross at (2, 3)."],
+["The graph shows the height h, in meters, of a ball t seconds after it is thrown. What is the maximum height of the ball, in meters?"+G(x=>-((x-2)**2)+9,0,4.9,0,10,[[2,9]]),0,9,"The highest point is at t = 2, where h = 9 meters."],
+["The table shows the scores of 10 students on a quiz."+T([["Score",1,2,3,4],["Students",2,3,4,1]])+"What is the mean score?",0,2.4,"Total = 1(2) + 2(3) + 3(4) + 4(1) = 24. Mean = 24 ÷ 10 = 2.4."],
+["x^2 + y^2 − 4x + 2y − 4 = 0 is the equation of a circle in the xy-plane. What is the radius of the circle?",0,3,"Complete the square: (x − 2)² + (y + 1)² = 9, so r = 3."],
+["The graph of a line is shown. What is the x-intercept?"+G(x=>-0.5*x+3,-2,8,-2,6,[[0,3],[6,0]]),["(6, 0)","(0, 6)","(3, 0)","(0, 3)"],0,"The line crosses the x-axis at (6, 0)."],
+["The graph of a quadratic function is shown. Which equation could define it?"+G(x=>(x+1)*(x-3),-3,5,-5,6,[[-1,0],[3,0]]),["y = (x − 1)(x + 3)","y = (x + 1)(x − 3)","y = (x + 1)(x + 3)","y = (x − 1)(x − 3)"],1,"Roots at x = −1 and x = 3 give factors (x + 1)(x − 3)."],
+["The price of a phone increased from $250 to $290. What is the percent increase?",["14%","16%","40%","86%"],1,"Increase = 40. 40 ÷ 250 = 0.16 = 16%."],
+["In a right triangle, sin A = 3/5. What is tan A? (Enter a fraction or decimal.)",0,0.75,"Adjacent = 4, so tan A = 3/4 = 0.75."],
+["A circle has circumference 20π. What is the area of a sector with central angle 72°?",["10π","20π","25π","50π"],1,"r = 10, so Area = 100π. Sector = (72/360) × 100π = 20π."],
+["If 3^{x} = 1/27, what is the value of x?",0,-3,"1/27 = 3^{−3}, so x = −3."],
+["A line is perpendicular to y = (1/2)x − 4 and passes through (2, 1). What is its y-intercept?",0,5,"Perpendicular slope m = −2. Using (2, 1): 1 = −2(2) + b → b = 5."],
+["In a 30-60-90 triangle, the hypotenuse has length 14. What is the length of the shorter leg?",0,7,"Shorter leg is half the hypotenuse: 14 ÷ 2 = 7."]);
+
+// Large Practice Question Bank (30 unique questions per module)
+const PRAC_BANK = [[
+  ["What is 35% of 180?", ["45", "54", "63", "72"], 2, ["Convert 35% to a decimal: 35% = 0.35.", "Multiply by 180: 0.35 × 180 = 63.", "Answer: C (63)"]],
+  ["If 4x − 9 = 19, what is the value of x?", 0, 7, ["Add 9 to both sides: 4x = 28.", "Divide both sides by 4: x = 7.", "Answer: 7"]],
+  ["The function h is defined by h(x) = 3x^2 − 4x + 1. What is h(3)?", ["10", "16", "22", "28"], 1, ["Substitute x = 3: 3(9) − 12 + 1 = 16.", "Answer: B (16)"]],
+  ["A streaming service charges a $15 setup fee plus $12 per month. A customer has a budget of at most $99 for m months. Which inequality models this situation?", ["15m + 12 ≤ 99", "12m + 15 ≤ 99", "27m ≤ 99", "12m − 15 ≤ 99"], 1, ["Total cost is 12m + 15. 'At most $99' means ≤ 99.", "Answer: B (12m + 15 ≤ 99)"]],
+  ["A jar contains 6 yellow, 9 orange, and 10 purple marbles. If one marble is selected at random, what is the probability that it is orange?", ["9/16", "9/25", "3/5", "2/5"], 1, ["Total = 6 + 9 + 10 = 25. Probability = 9/25.", "Answer: B (9/25)"]],
+  ["A printer prints 24 pages per minute. How many pages does it print in 1.75 hours?", 0, 2520, ["1.75 hours = 105 minutes.", "105 × 24 = 2,520 pages.", "Answer: 2520"]],
+  ["y = 3x − 2<br>2x + y = 18<br>The solution to the system is (x, y). What is the value of y?", ["4", "8", "10", "14"], 2, ["2x + (3x − 2) = 18 → 5x = 20 → x = 4.", "y = 3(4) − 2 = 10.", "Answer: C (10)"]],
+  ["Triangle PQR is similar to triangle STU, with P corresponding to S and Q corresponding to T. If angle P measures 48° and angle T measures 75°, what is the measure of angle R?", ["48°", "57°", "75°", "123°"], 1, ["Angle Q = angle T = 75°.", "R = 180° − 48° − 75° = 57°.", "Answer: B (57°)"]],
+  ["What is the mean of the data set 6, 11, 14, 15, 24?", 0, 14, ["Sum = 70. Mean = 70 ÷ 5 = 14.", "Answer: 14"]],
+  ["What is the positive solution to x^2 − 81 = 0?", 0, 9, ["x² = 81 → x = ±9. Positive solution is 9.", "Answer: 9"]],
+  ["Which expression is equivalent to 4(3x − 2) − 5(x − 1)?", ["7x − 3", "7x − 13", "17x − 3", "7x − 1"], 0, ["12x − 8 − 5x + 5 = 7x − 3.", "Answer: A (7x − 3)"]],
+  ["A line in the xy-plane passes through (−1, 4) and (3, 16). What is the slope of the line?", ["1/3", "3", "4", "5"], 1, ["m = (16 − 4) / (3 − (−1)) = 12 / 4 = 3.", "Answer: B (3)"]],
+  ["A circle has a circumference of 18π. What is its area?", ["9π", "18π", "36π", "81π"], 3, ["2πr = 18π → r = 9. A = π(9)² = 81π.", "Answer: D (81π)"]],
+  ["A savings account starts with $1,500 and earns 4% interest compounded annually. Which function models the balance B(t) after t years?", ["1500(0.04)^t", "1500(1.04)^t", "1500 + 1.04t", "1500(1.4)^t"], 1, ["Annual multiplier is 1 + 0.04 = 1.04.", "Answer: B (1500(1.04)^t)"]],
+  ["3x − 4y = 10<br>6x + ky = 25<br>For what value of k does the system have no solution?", 0, -8, ["Multiply first equation by 2: 6x − 8y = 20.", "Matching coefficients gives k = −8.", "Answer: −8"]],
+  ["The length of a rectangle is 5 more than twice its width. If the perimeter is 64, what is the width of the rectangle?", 0, 9, ["2(2w + 5 + w) = 64 → 3w + 5 = 32 → w = 9.", "Answer: 9"]],
+  ["The graph of a line is shown." + G(x => -2*x + 6, -1, 5, -2, 8, [[0, 6], [3, 0]]) + "Which equation defines the line?", ["y = −2x + 6", "y = 2x + 6", "y = −1/2 x + 6", "y = −2x + 3"], 0, ["y-intercept b = 6, slope m = −2.", "Answer: A (y = −2x + 6)"]],
+  ["A right triangle has a hypotenuse of 13 and one leg of length 5. What is the length of the other leg?", ["8", "12", "14", "18"], 1, ["a² + 25 = 169 → a² = 144 → a = 12.", "Answer: B (12)"]],
+  ["What is the median of the data set 14, 7, 22, 9, 18, 11, 25?", 0, 14, ["Sorted: 7, 9, 11, 14, 18, 22, 25. Middle value is 14.", "Answer: 14"]],
+  ["A cyclist travels at 15 meters per second. What is this speed in kilometers per hour?", ["36", "45", "54", "60"], 2, ["15 × 3.6 = 54 km/h.", "Answer: C (54)"]],
+  ["A plumber's total bill B, in dollars, for a job lasting h hours is given by B(h) = 65h + 80. What is the best interpretation of 80 in this context?", ["The hourly rate", "The flat service call fee", "The total cost for 80 hours", "The number of jobs completed"], 1, ["80 is the y-intercept (initial flat fee when h = 0).", "Answer: B (The flat service call fee)"]],
+  ["If 3^{2x − 1} = 27, what is the value of x?", 0, 2, ["27 = 3³ → 2x − 1 = 3 → x = 2.", "Answer: 2"]],
+  ["A shirt originally costs $40 and is on sale for 25% off. What is the sale price in dollars?", 0, 30, ["25% of 40 is 10. 40 − 10 = $30.", "Answer: 30"]],
+  ["What is the y-intercept of the line 3x − 2y = 12?", ["(0, −6)", "(0, 6)", "(4, 0)", "(−4, 0)"], 0, ["Set x = 0: −2y = 12 → y = −6.", "Answer: A ((0, −6))"]],
+  ["If f(x) = −2(x − 3)^2 + 11, what is the maximum value of f?", 0, 11, ["Vertex form gives vertex (3, 11). Since a = −2 < 0, maximum is 11.", "Answer: 11"]],
+  ["A data set has values 10, 12, 12, 15, 21. What is the range of the data set?", 0, 11, ["Range = max − min = 21 − 10 = 11.", "Answer: 11"]],
+  ["Which expression is equivalent to (x^3)^4 · x^2?", ["x^9", "x^12", "x^14", "x^24"], 2, ["(x³)^4 = x^12. x^12 · x² = x^14.", "Answer: C (x^14)"]],
+  ["In a right triangle, one acute angle is 35°. What is the measure of the other acute angle in degrees?", 0, 55, ["90° − 35° = 55°.", "Answer: 55"]],
+  ["A cylinder has radius 3 and height 10. What is its volume?", ["30π", "60π", "90π", "100π"], 2, ["V = πr²h = π(9)(10) = 90π.", "Answer: C (90π)"]],
+  ["If 5x + 3y = 29 and x = 4, what is the value of y?", 0, 3, ["5(4) + 3y = 29 → 20 + 3y = 29 → 3y = 9 → y = 3.", "Answer: 3"]]
+],[
+  ["If 5(x + 2) = 3x + 24, what is the value of x?", ["2", "7", "12", "17"], 1, ["5x + 10 = 3x + 24 → 2x = 14 → x = 7.", "Answer: B (7)"]],
+  ["3x + 2y = 15<br>3x − y = 6<br>The solution to the system is (x, y). What is the value of x?", 0, 3, ["Subtract: 3y = 9 → y = 3. Then 3x − 3 = 6 → x = 3.", "Answer: 3"]],
+  ["Which expression is equivalent to (2x + 3)^2 − (2x − 3)^2?", ["18", "12x", "24x", "8x^2 + 18"], 2, ["(4x² + 12x + 9) − (4x² − 12x + 9) = 24x.", "Answer: C (24x)"]],
+  ["How many distinct real solutions does 3x^2 − 6x + 3 = 0 have?", ["Zero", "Exactly one", "Exactly two", "Infinitely many"], 1, ["Discriminant = (−6)² − 4(3)(3) = 0 → exactly one real solution.", "Answer: B (Exactly one)"]],
+  ["What is the larger solution of x^2 − 11x + 24 = 0?", 0, 8, ["(x − 3)(x − 8) = 0 → larger solution is 8.", "Answer: 8"]],
+  ["A laptop purchased for $1,200 depreciates by 15% each year. To the nearest dollar, what is its value after 2 years?", ["$840", "$867", "$900", "$1,020"], 1, ["1,200 × (0.85)² = $867.", "Answer: B ($867)"]],
+  ["A line y = mx + b passes through (1, 5) and (4, 14). What is the value of m − b?", 0, 1, ["m = (14 − 5)/(4 − 1) = 3. b = 5 − 3 = 2. m − b = 1.", "Answer: 1"]],
+  ["Which point lies on the circle (x + 1)^2 + (y − 4)^2 = 100?", ["(5, 12)", "(2, 8)", "(−1, 10)", "(4, 9)"], 0, ["(5 + 1)² + (12 − 4)² = 36 + 64 = 100.", "Answer: A ((5, 12))"]],
+  ["In a right triangle, cos B = 8/17 and the hypotenuse is 51. What is the length of the side adjacent to angle B?", 0, 24, ["Adjacent = 51 × (8/17) = 24.", "Answer: 24"]],
+  ["Which expression is equivalent to (x^2 − 25)/(x + 5), where x ≠ −5?", ["x − 5", "x + 5", "x^2 − 5", "x − 25"], 0, ["Factor numerator: (x − 5)(x + 5) / (x + 5) = x − 5.", "Answer: A (x − 5)"]],
+  ["A jacket's price is decreased by 25%, and then the new price is increased by 20%. Compared to the original price, the final price is", ["5% lower", "10% lower", "10% higher", "the same"], 1, ["0.75 × 1.20 = 0.90 → 10% lower.", "Answer: B (10% lower)"]],
+  ["Four burgers and 2 fries cost $22. Two burgers and 2 fries cost $14. What is the cost, in dollars, of one burger?", 0, 4, ["Subtract: 2b = 8 → b = 4.", "Answer: 4"]],
+  ["A circle has radius 9. An arc of the circle has a central angle of 80°. What is the length of the arc?", ["2π", "4π", "8π", "18π"], 1, ["(80/360) × 18π = 4π.", "Answer: B (4π)"]],
+  ["What is the negative solution to |3x + 3| = 12?", 0, -5, ["3x + 3 = −12 → 3x = −15 → x = −5.", "Answer: −5"]],
+  ["The graph of a parabola is shown." + G(x => (x - 1)**2 - 4, -2, 4, -5, 5, [[1, -4], [-1, 0], [3, 0]]) + "What is the minimum value of the function?", ["−4", "−1", "1", "3"], 0, ["Vertex is (1, −4), so minimum value is −4.", "Answer: A (−4)"]],
+  ["Two similar polygons have corresponding sides in the ratio 2 : 7. If the area of the smaller polygon is 12, what is the area of the larger polygon?", 0, 147, ["Area ratio = (7/2)² = 49/4. 12 × 49/4 = 147.", "Answer: 147"]],
+  ["What is the measure, in radians, of a 225° angle?", ["3π/4", "5π/4", "7π/4", "5π/6"], 1, ["225 × π/180 = 5π/4.", "Answer: B (5π/4)"]],
+  ["5x + 10y = 15<br>kx + 6y = 9<br>For what value of k does the system have infinitely many solutions?", 0, 3, ["First equation simplifies to x + 2y = 3; multiply by 3 → 3x + 6y = 9, so k = 3.", "Answer: 3"]],
+  ["What is the volume of a right circular cylinder with radius 4 and height 5?", ["20π", "40π", "80π", "100π"], 2, ["V = π(16)(5) = 80π.", "Answer: C (80π)"]],
+  ["A population of 120 bacteria doubles every 3 hours. How many bacteria are there after 15 hours?", 0, 3840, ["5 doubling periods: 120 × 2^5 = 3,840.", "Answer: 3840"]],
+  ["The circle x^2 + y^2 + 8x − 6y = 11 has radius r. What is the value of r?", 0, 6, ["(x + 4)² + (y − 3)² = 11 + 16 + 9 = 36 → r = 6.", "Answer: 6"]],
+  ["In a right triangle, cos x° = 0.6. What is the value of sin(90 − x)°?", ["0.4", "0.6", "0.8", "1.67"], 1, ["By cofunction identity, sin(90 − x)° = cos x° = 0.6.", "Answer: B (0.6)"]],
+  ["A circle has area 64π. What is its diameter?", 0, 16, ["r² = 64 → r = 8 → diameter = 16.", "Answer: 16"]],
+  ["If 2x − 5y = 11 and x + 5y = 1, what is the value of x?", 0, 4, ["Add equations: 3x = 12 → x = 4.", "Answer: 4"]],
+  ["What is the value of x if log_2(x) = 5?", 0, 32, ["x = 2^5 = 32.", "Answer: 32"]],
+  ["A parabola has vertex (2, −3) and passes through (4, 5). What is the value of a in y = a(x − 2)^2 − 3?", 0, 2, ["5 = a(4 − 2)² − 3 → 8 = 4a → a = 2.", "Answer: 2"]],
+  ["What is the slope of a line perpendicular to 3x + 6y = 12?", ["−2", "−1/2", "1/2", "2"], 3, ["Given line has slope −1/2. Perpendicular slope is 2.", "Answer: D (2)"]],
+  ["In a 30-60-90 triangle, the shorter leg has length 6. What is the length of the longer leg?", ["6√2", "6√3", "12", "12√3"], 1, ["Longer leg = shorter leg × √3 = 6√3.", "Answer: B (6√3)"]],
+  ["If 40% of x is equal to 25% of 80, what is x?", 0, 50, ["0.4x = 20 → x = 50.", "Answer: 50"]],
+  ["What is the median of 2, 7, 10, 14, 18, 25?", 0, 12, ["Average of middle two values: (10 + 14)/2 = 12.", "Answer: 12"]]
+]];
+
+let Q=BANK.map(b=>b.slice(0,22));
+function rng(s){let h=1779033703^s.length;for(let i=0;i<s.length;i++){h=Math.imul(h^s.charCodeAt(i),3432918353);h=h<<13|h>>>19}let a=h>>>0;return()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function sel(code,shuf,src){const r=rng(code);return (src||BANK).map(b=>{const a=b.slice();if(shuf)for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a.slice(0,22)})}
+function teach(){if(prompt("Teacher PIN")!==TEACHER_PIN)return;const d=document.createElement("div");d.className="md";d.innerHTML=`<div><b>Teacher options</b><p><label>Version code (leave blank to give every student a new random version)<br><input type="text" id="vc" value="${esc(S.vc)}"></label></p><p><label><input type="checkbox" id="sh" ${S.shuf?"checked":""}> Shuffle the questions and pick a different mix for each version</label></p><button onclick="S.vc=$('vc').value.trim();S.shuf=$('sh').checked;key(BANK,'Exam Bank (${BANK[0].length+BANK[1].length} total)')">Exam Answer Key</button> <button onclick="S.vc=$('vc').value.trim();S.shuf=$('sh').checked;key(PRAC_BANK,'Practice Bank (${PRAC_BANK[0].length+PRAC_BANK[1].length} total)')">Practice Answer Key</button> <button class="p" onclick="S.vc=$('vc').value.trim();S.shuf=$('sh').checked;this.closest('.md').remove()">Save</button></div>`;document.body.appendChild(d)}
+function key(src,label){const L=S.vc?sel(S.vc,S.shuf,src):src,d=document.createElement("div");d.className="md";d.innerHTML=`<div style="max-width:820px"><b>${label} ${S.vc?"– version "+esc(S.vc):"– full question bank"}</b>`+L.map((b,m)=>`<h3>Module ${m+1} (${b.length} questions)</h3>`+b.map((q,i)=>{const sText=Array.isArray(q[3])?q[3].map(x=>sup(x)).join("<br>"):sup(q[3]);const v=videoFor(q);return `<div class="r"><b>${i+1}.</b> ${sup(q[0])}${q[1]?"<br>"+q[1].map((c,k)=>"ABCD"[k]+") "+sup(c)).join(" &nbsp; "):""}<br><b>Answer: ${q[1]?"ABCD"[q[2]]:q[2]}</b><br>${sText}<br><a href="https://www.youtube.com/watch?v=${v.id}" target="_blank" rel="noopener">Video: ${esc(v.title)}</a></div>`}).join("")).join("")+`<button class="p" onclick="this.closest('.md').remove()">Close</button></div>`;document.body.appendChild(d)}
+let S={mode:"exam",shuf:true,vc:"",code:"",scr:"setup",name:"",m:0,i:0,a:[{},{}],chk:[{},{}],vid:[{},{}],fl:[{},{}],t:MIN*60,hide:false},tmr,calc,sent="";
+const $=id=>document.getElementById(id),esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const sup=t=>t.replace(/\^\{([^}]*)\}/g,"<sup>$1</sup>").replace(/\^(-?\w+)/g,"<sup>$1</sup>");
+const fmt=s=>String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0");
+function num(s){s=String(s).trim().replace(/−/g,"-");let m=s.match(/^(-?\d+(?:\.\d+)?)\/(\d+(?:\.\d+)?)$/);if(m)return m[1]/m[2];return /^-?(\d+\.?\d*|\.\d+)$/.test(s)?parseFloat(s):NaN}
+function ok(m,i){const q=Q[m][i],a=S.a[m][i];if(a==null||a==="")return false;return q[1]?a===q[2]:Math.abs(num(a)-q[2])<1e-6}
+function tc(){document.body.classList.toggle("co");if(document.body.classList.contains("co")){if(!calc){if(window.Desmos){calc=Desmos.GraphingCalculator($("dz"),{keypad:true,expressions:true})}else $("dz").innerHTML='<div class="m"><b>Desmos could not load.</b><br>Check your internet connection and reload this page.</div>'}else calc&&calc.resize()}}
+function tick(){S.t--;if(S.t<=0){S.t=0;submit(true)}const e=$("tm");if(e)e.textContent=S.hide?"––:––":fmt(S.t)}
+function begin(){const n=$("nm").value.trim();if(!n){$("nm").focus();$("er").textContent="Enter your name to begin.";return}
+const mdEl=document.querySelector('input[name="md"]:checked');
+S.mode=mdEl?mdEl.value:"exam";
+S.name=n;S.code=S.vc||Math.random().toString(36).slice(2,6).toUpperCase();
+Q=sel(S.code,S.shuf,S.mode==="practice"?PRAC_BANK:BANK);
+S.a=[{},{}];S.chk=[{},{}];S.vid=[{},{}];S.fl=[{},{}];S.scr="q";S.m=0;S.i=0;S.t=MIN*60;clearInterval(tmr);tmr=setInterval(tick,1000);R()}
+function pick(k){if(S.mode==="practice"&&S.chk[S.m][S.i])return;S.a[S.m][S.i]=k;R()}
+function checkQ(){const a=S.a[S.m][S.i];if(a==null||String(a).trim()===""){alert("Choose or enter an answer first.");return}S.chk[S.m][S.i]=true;R()}
+function toggleVid(){S.vid[S.m][S.i]=!S.vid[S.m][S.i];R()}
+function flag(){S.fl[S.m][S.i]=!S.fl[S.m][S.i];R()}function go(i){S.i=i;R()}
+function navm(){const m=S.m,d=document.createElement("div");d.className="md";d.onclick=e=>{if(e.target===d)d.remove()};
+let g="";Q[m].forEach((_,i)=>g+=`<button class="${S.a[m][i]!=null&&S.a[m][i]!==""?"a ":""}${i==S.i?"c ":""}${S.fl[m][i]?"f":""}" onclick="this.closest('.md').remove();go(${i})">${i+1}</button>`);
+d.innerHTML=`<div><b>Module ${m+1} · Questions</b><div class="g">${g}</div><p class="hint">Blue = answered · flag = marked for review</p><button class="p" onclick="this.closest('.md').remove();if(confirm('Submit Module ${m+1} now? You cannot return to it.'))submit()">Submit module ${m+1}</button> <button onclick="this.closest('.md').remove()">Keep working</button></div>`;document.body.appendChild(d)}
+function ref(){const d=document.createElement("div");d.className="md";d.onclick=e=>{if(e.target===d)d.remove()};d.innerHTML=`<div><b>Reference</b><p>Circle: A = πr², C = 2πr · Rectangle: A = lw · Triangle: A = ½bh · Pythagorean: c² = a² + b²<br>Special right triangles: 30-60-90 sides x, x√3, 2x; 45-45-90 sides s, s, s√2<br>Box: V = lwh · Cylinder: V = πr²h · Sphere: V = 4/3 πr³ · Cone: V = 1/3 πr²h · Pyramid: V = 1/3 lwh<br>A circle has 360 degrees of arc, or 2π radians. The angles of a triangle add to 180°.</p><button class="p" onclick="this.closest('.md').remove()">Close</button></div>`;document.body.appendChild(d)}
+function submit(auto){clearInterval(tmr);document.querySelectorAll(".md").forEach(e=>e.remove());if(S.m==0){S.scr="brk";R()}else{S.scr="res";R();send()}}
+function nextMod(){S.m=1;S.i=0;S.t=MIN*60;S.scr="q";tmr=setInterval(tick,1000);R()}
+function solText(q){return Array.isArray(q[3])?q[3].join(" "):q[3]}
+function sum(){let t=0,s=`${TITLE} (${S.mode==="practice"?"Practice Mode":"Exam Mode"}) – ${S.name} – version ${S.code}\n`,d="";[0,1].forEach(m=>{let c=0;Q[m].forEach((q,i)=>{if(ok(m,i))c++;else{const a=S.a[m][i];d+=`\nM${m+1} Q${i+1}: ${txt(q[0])} | Student: ${a==null||a===""?"blank":q[1]?"ABCD"[a]:a} | Correct: ${q[1]?"ABCD"[q[2]]:q[2]} | ${solText(q)}\n`}});t+=c;s+=`Module ${m+1}: ${c}/${Q[m].length}\n`});return s+`Total: ${t}/${Q[0].length+Q[1].length}\n\nMissed questions:${d}`}
+async function send(){const e=()=>$("st");if(!/^https:\/\/formspree\.io\/f\/\w+$/.test(FORM_URL))return;try{const r=await fetch(FORM_URL,{method:"POST",headers:{Accept:"application/json","Content-Type":"application/json"},body:JSON.stringify({_subject:TITLE+" ("+S.mode+") – "+S.name,student:S.name,message:sum()})});sent=r.ok?"✔ Results were sent to your teacher.":"✘ Could not send automatically.";}catch(x){sent="✘ Could not send automatically (check your internet)."}if(e())e().textContent=sent}
+function R(){const A=$("app");
+if(S.scr=="setup"){A.innerHTML=`<main><div class="card"><h1>SAT Math Practice Test</h1><p>Digital format · 2 modules · 22 randomly selected questions per module (drawn from <b>${BANK[0].length+BANK[1].length}</b> exam questions &amp; <b>${PRAC_BANK[0].length+PRAC_BANK[1].length}</b> practice questions) · 35 minutes per module.</p><ul><li>Each module is timed on its own. When time runs out, the module is submitted.</li><li>Once you submit Module 1, you cannot go back to it.</li><li>The Desmos graphing calculator and the reference sheet are built in. Use the Calculator button at any time.</li><li><b>Exam mode</b> uses the expanded test bank with results at the end. <b>Practice mode</b> uses the expanded practice bank with instant answer checking, worked solutions, and topic-matched video explanations.</li></ul><p><label>Your name<br><input type="text" id="nm" autocomplete="name"></label></p>
+<div class="modes">
+  <label><input type="radio" name="md" value="exam" ${S.mode==="exam"?"checked":""}><span>Exam<small>answers at the end</small></span></label>
+  <label><input type="radio" name="md" value="practice" ${S.mode==="practice"?"checked":""}><span>Practice<small>check + solution + video</small></span></label>
+</div>
+<p id="er" class="hint" style="color:var(--bad)"></p><button class="p" onclick="begin()">Start Module 1</button> <button onclick="teach()">Teacher options</button></div></main>`;return}
+if(S.scr=="brk"){A.innerHTML=`<main><div class="card"><h1>Module 1 submitted</h1><p>Take a short break if you need one. The 35 minutes for Module 2 start when you press the button.</p><button class="p" onclick="nextMod()">Start Module 2</button></div></main>`;return}
+if(S.scr=="res"){let t=0,h="";[0,1].forEach(m=>{let c=Q[m].filter((_,i)=>ok(m,i)).length;t+=c;h+=`<h3>Module ${m+1}: ${c} / ${Q[m].length}</h3>`;Q[m].forEach((q,i)=>{const y=ok(m,i),a=S.a[m][i],yc=a==null||a===""?"(blank)":q[1]?"ABCD"[a]:esc(a),cc=q[1]?"ABCD"[q[2]]:q[2];
+const v=videoFor(q);
+const revSol=S.mode==="practice"?`<div style="margin-top:6px;font-size:14.5px;color:#445">${Array.isArray(q[3])?q[3].map(x=>sup(x)).join("<br>"):sup(q[3])}<br><a href="https://www.youtube.com/watch?v=${v.id}" target="_blank" rel="noopener">Watch review video: ${esc(v.title)}</a></div>`:"";
+h+=`<div class="r ${y?"y":"n"}"><b>${i+1}.</b> ${y?"Correct":"Your answer: "+yc+" · Correct answer: "+cc}${revSol}</div>`})});
+A.innerHTML=`<main><div class="card"><h1>Results for ${esc(S.name)} (${S.mode==="practice"?"Practice":"Exam"})</h1><div class="sc">${t} / ${Q[0].length+Q[1].length}</div><p class="hint">Raw score (number correct). This is practice, so it is not converted to the 200–800 scale.</p><p id="st" style="font-weight:600">${sent||"Sending results…"}</p><button onclick="send()">Send again</button> <button class="p" onclick="location.reload()">New test</button><p class="hint">Your teacher has received your answers and will review them with you.</p>${S.mode==="practice"?h:""}</div></main>`;return}
+const m=S.m,i=S.i,q=Q[m][i],a=S.a[m][i],done=S.mode==="practice"&&!!S.chk[m][i],showVid=S.mode==="practice"&&!!S.vid[m][i];let body="";
+if(q[1]){
+  body=q[1].map((c,k)=>{
+    let cls="o";
+    if(a===k)cls+=" s";
+    if(done){if(k===q[2])cls+=" ok";else if(a===k)cls+=" bad";}
+    return `<button class="${cls}" onclick="pick(${k})" ${done?"disabled":""}><i>${"ABCD"[k]}</i><span>${sup(c)}</span></button>`;
+  }).join("");
+}else{
+  body=`<input class="spr" type="text" inputmode="decimal" maxlength="7" value="${a==null?"":esc(a)}" ${done?"disabled":""} oninput="S.a[S.m][S.i]=this.value" aria-label="Your answer"><p class="hint">Up to 5 characters (6 if negative). Fractions like 3/4 or decimals are fine.</p>`;
+}
+if(S.mode==="practice"){
+  const v=videoFor(q);
+  if(!done){
+    body+=`<button class="chk-btn" onclick="checkQ()">Check answer</button><button class="vid-btn" onclick="toggleVid()">${showVid?"Hide video":"Watch video help"}</button>`;
+  }else{
+    const isOk=ok(m,i),cc=q[1]?"ABCD"[q[2]]+") "+sup(q[1][q[2]]):q[2];
+    const steps=Array.isArray(q[3])?`<ol>${q[3].map(st=>`<li>${sup(st)}</li>`).join("")}</ol>`:`<p style="margin:0">${sup(q[3])}</p>`;
+    body+=`<div class="fb ${isOk?"ok":"bad"}"><b>${isOk?"✔ Correct!":"✘ Not quite."}</b> Correct answer: <b>${cc}</b></div>
+    <div class="sol-box"><h4>Worked solution</h4>${steps}</div>
+    <button class="vid-btn" onclick="toggleVid()">${showVid?"Hide video explanation":"Watch video explanation"}</button>`;
+  }
+  if(showVid){
+    body+=`<div class="vid-box"><div class="vid-top"><b>${esc(v.title)}</b><a href="https://www.youtube.com/watch?v=${v.id}" target="_blank" rel="noopener">Open on YouTube ↗</a></div><div class="vid-frame"><iframe src="https://www.youtube-nocookie.com/embed/${v.id}?rel=0" title="${esc(v.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></div>`;
+  }
+}
+A.innerHTML=`<header><b>Module ${m+1} · Math ${S.mode==="practice"?"(Practice)":""}</b><span class="sp"></span><span id="tm">${S.hide?"––:––":fmt(S.t)}</span><button onclick="S.hide=!S.hide;R()">${S.hide?"Show":"Hide"} time</button><button onclick="ref()">Reference</button><button class="p" onclick="tc()">Calculator</button></header>
+<main><div class="card"><div class="qh"><span class="n">${i+1}</span><span>Question ${i+1} of ${Q[m].length}</span><button class="fl ${S.fl[m][i]?"on":""}" onclick="flag()">${S.fl[m][i]?"Marked":"Mark for review"}</button></div><div class="q">${sup(q[0])}</div>${body}</div></main>
+<footer><b>${esc(S.name)}</b><button onclick="navm()">Question ${i+1} of ${Q[m].length} ▴</button><span><button ${i==0?"disabled":""} onclick="go(${i-1})">Back</button> <button class="p" onclick="${i==Q[m].length-1?"navm()":"go("+(i+1)+")"}">${i==Q[m].length-1?"Review":"Next"}</button></span></footer>`}
+R();
+</script></body></html>
